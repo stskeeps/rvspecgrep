@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "riscv-isa-manual",
+    "url": "https://github.com/riscv/riscv-isa-manual.git",
+    "branch": "main",
+    "adocPath": "src"
+  },
+  {
+    "repo": "riscv-profiles",
+    "url": "https://github.com/riscv/riscv-profiles.git",
+    "branch": "main",
+    "adocPath": "."
+  },
+  {
+    "repo": "riscv-debug-spec",
+    "url": "https://github.com/riscv/riscv-debug-spec.git",
+    "branch": "main",
+    "adocPath": "."
+  }
+]
