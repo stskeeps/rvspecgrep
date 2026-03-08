@@ -2,6 +2,8 @@
 
 API for searching RISC-V specification AsciiDoc files. Designed for agent consumption with structured JSON, OpenAPI schema, and citation-ready responses.
 
+**Scope:** RVA23U-focused — Unprivileged + Privileged ISA, RVA23 profile, and ELF psABI for application binaries.
+
 ## Setup
 
 ```bash

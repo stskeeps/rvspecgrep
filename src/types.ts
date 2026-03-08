@@ -3,6 +3,7 @@ export interface SpecManifestEntry {
   url: string;
   branch: string;
   adocPath: string;
+  description?: string;
 }
 
 export interface IndexedFile {

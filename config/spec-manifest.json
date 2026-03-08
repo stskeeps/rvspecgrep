@@ -3,18 +3,21 @@
     "repo": "riscv-isa-manual",
     "url": "https://github.com/riscv/riscv-isa-manual.git",
     "branch": "main",
-    "adocPath": "src"
+    "adocPath": "src",
+    "description": "Unprivileged + Privileged ISA, base (RV64I) and extensions (M, A, F, D, C, V, Z*, etc.) used in RVA23U"
   },
   {
     "repo": "riscv-profiles",
     "url": "https://github.com/riscv/riscv-profiles.git",
     "branch": "main",
-    "adocPath": "."
+    "adocPath": "src",
+    "description": "RVA23U64 profile definition, profile-defined extensions"
   },
   {
-    "repo": "riscv-debug-spec",
-    "url": "https://github.com/riscv/riscv-debug-spec.git",
-    "branch": "main",
-    "adocPath": "."
+    "repo": "riscv-elf-psabi-doc",
+    "url": "https://github.com/riscv-non-isa/riscv-elf-psabi-doc.git",
+    "branch": "master",
+    "adocPath": ".",
+    "description": "ELF psABI, calling conventions, DWARF for RVA23 application binaries"
   }
 ]
